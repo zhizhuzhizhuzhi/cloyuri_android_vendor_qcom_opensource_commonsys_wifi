@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/opensource/commonsys/wifi",
+  "repository": "cloyuri_android_vendor_qcom_opensource_commonsys_wifi",
+  "source_revision": "230621a492bbc444523c7d91b4bd0f19621426d1",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
